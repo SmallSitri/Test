@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta charset="UTF-8">
+    <title>Шашлычная у Палыча</title>
+    <meta name="description" content="Лучший шашлык в городе">
+    <link rel="stylesheet" href="style.css" type="text/css">
+    <script defer src="./test.js"></script>
+</head>
+<body>
+    <header>
+        <img src="
+https://www.koolinar.ru/all_image/article/6/6968/article-65d0c0ed-bb3d-4b04-b9f9-caac62329d8b_large.png
+" alt="логотип" class="logo">
+        <h1><span>Шашлычная у Палыча</span> - ваш выбор в мире шашлыка!</h1>
+        <h3>Выполним Ваш заказ на высшем уровне</h3>
+        <nav>
+            <a href="#about">Кто мы такие</a>
+            <a href="#process">Наши создания</a>
+            <a href="#form">ЗАКАЗАТЬ</a>
+        </nav>
+    </header>
+
+    <!-- Слайдер (ИСПРАВЛЕН) -->
+    <div class="slider-container">
+        <div class="slider-track">
+            <div class="slider-slide">
+                <img src="
+https://i.pinimg.com/736x/3d/6d/37/3d6d37f814fee809110d0a1c480d4060.jpg
+" alt="Шашлык 1">
+                <div class="slider-caption">Некоторые виды шашлыка</div>
+            </div>
+            <div class="slider-slide">
+                <img src="
+https://i.pinimg.com/736x/62/04/7c/62047c7c2c7521f205546423d04c3437.jpg
+" alt="Шашлык 2">
+                <div class="slider-caption">Куриный шашлык на углях</div>
+            </div>
+            <div class="slider-slide">
+                <img src="
+https://i.pinimg.com/736x/64/ce/7c/64ce7c2ff098a85fdee01a0685f0caaf.jpg
+" alt="Шашлык 3">
+                <div class="slider-caption">Бараний шашлык по-кавказски</div>
+            </div>
+            <div class="slider-slide">
+                <img src="
+https://i.pinimg.com/1200x/4d/38/58/4d38589ca1f68f186dc03857e2676ce5.jpg
+" alt="Шашлык 4">
+                <div class="slider-caption">Вегетарианские шашлычки</div>
+            </div>
+        </div>
+        <button class="slider-btn slider-prev" id="prevBtn">&#10094;</button>
+        <button class="slider-btn slider-next" id="nextBtn">&#10095;</button>
+        <div class="slider-dots" id="sliderDots"></div>
+    </div>
+
+    <main>
+        <section id="about">
+            <div class="container">
+                <h2>Кто мы такие в мире шашлыка</h2>
+                <p>Мы — команда, для которой шашлык — не просто еда, а целая философия. Мы любим каждую деталь процесса: от выбора мяса до идеального мангала и времени жарки.</p>
+                <p>В нашем мире шашлыка важен не только вкус, но и атмосфера: дым, смех, разговоры у костра и ощущение, что всё делается по‑домашнему, с душой.</p>
+                <div class="about-features">
+                    <div class="feature">
+                        <h3>Настоящий вкус</h3>
+                        <p>Мы готовим шашлык так, как его любят настоящие ценители</p>
+                    </div>
+                    <div class="feature">
+                        <h3>По‑семейному</h3>
+                        <p>Наши рецепты и секреты — от деда, папы и друзей гриль‑вечеринок</p>
+                    </div>
+                    <div class="feature">
+                        <h3>Без компромиссов</h3>
+                        <p>Свежее мясо, хороший огонь и правильный маринад</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="process">
+            <h2>Наши фирменные блюда</h2>
+            <div class="step" id="step-1">
+                <p>Шашлык из свинины</p>
+            </div>
+            <div class="step" id="step-2">
+                <p>Шашлык из баранины</p>
+            </div>
+            <div class="step" id="step-3">
+                <p>Люля-кебаб</p>
+            </div>
+        </section>
+
+        <section id="form">
+            <h2>Оставить заявку</h2>
+            <form id="contactForm">
+                <label for="formName">
+                    <span id="nameMessage"></span>
+                    <input id="formName" type="text" placeholder="Ваше имя">
+                </label>
+                <label for="formPhone">
+                    <span id="phoneMessage"></span>
+                    <input id="formPhone" type="text" placeholder="Контактный телефон">
+                </label>
+                <label for="formAgreement">
+                    <span id="agreementMessage"></span>
+                    <input id="formAgreement" type="checkbox" checked>
+                    Согласен на обработку переданных контактных данных
+                </label>
+                <button id="formButton">ОТПРАВИТЬ</button>
+            </form>
+        </section>
+    </main>
+
+    <!-- Таймер акции (ДОБАВЛЕН рабочая версия) -->
+    <div class="sale-timer">
+        <div class="sale-banner">
+            <h2>🔥 РАСПРОДАЖА ШАШЛЫКОВ 🔥</h2>
+            <p>Скидки до 40% на все шашлыки!</p>
+        </div>
+        <div class="timer-container">
+            <div class="timer-block">
+                <div class="timer-number" id="saleDays">00</div>
+                <div class="timer-label">Дней</div>
+            </div>
+            <div class="timer-separator">:</div>
+            <div class="timer-block">
+                <div class="timer-number" id="saleHours">00</div>
+                <div class="timer-label">Часов</div>
+            </div>
+            <div class="timer-separator">:</div>
+            <div class="timer-block">
+                <div class="timer-number" id="saleMinutes">00</div>
+                <div class="timer-label">Минут</div>
+            </div>
+            <div class="timer-separator">:</div>
+            <div class="timer-block">
+                <div class="timer-number" id="saleSeconds">00</div>
+                <div class="timer-label">Секунд</div>
+            </div>
+        </div>
+        <div class="sale-message" id="saleMessage">
+            🎉 Успейте заказать со скидкой!
+        </div>
+    </div>
+
+    <!-- Футер (ИСПРАВЛЕН - теперь текст помещается) -->
+    <footer class="shashlyk-footer">
+        <div class="footer-container">
+            <div class="footer-section">
+                <h3 class="footer-title">Шашлычная у Палыча</h3>
+                <p class="footer-item">Лучший шашлык в городе! Готовим на углях по фирменному рецепту. Свежее мясо, авторские соусы и уютная атмосфера.</p>
+            </div>
+            <div class="footer-section">
+                <h3 class="footer-title">Контакты</h3>
+                <p class="footer-item">📍 Адрес: г. Москва, ул. Пушкина, д. 12/22</p>
+                <p class="footer-item">📞 Телефон: +7 (495) 123-45-67</p>
+                <p class="footer-item">📧 Email: 
+info@shashlykupalycha.ru
+</p>
+            </div>
+            <div class="footer-section">
+                <h3 class="footer-title">Режим работы</h3>
+                <p class="footer-item">Пн–Чт: 11:00 – 22:00</p>
+                <p class="footer-item">Пт–Сб: 11:00 – 23:00</p>
+                <p class="footer-item">Вс: 12:00 – 23:00</p>
+            </div>
+            <div class="footer-section">
+                <h3 class="footer-title">Мы в соцсетях</h3>
+                <div class="social-links">
+                    <a href="#" class="social-link">ВКонтакте</a>
+                    <a href="#" class="social-link">Telegram</a>
+                    <a href="#" class="social-link">Instagram</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 Шашлычная у Палыча. Все права защищены.</p>
+        </div>
+    </footer>
+
+    <div id="popUp">
+        <div>
+            <p class="big">Ваши данные отправлены!</p>
+            <p class="small">Кликните по экрану чтобы закрыть это уведомление</p>
+        </div>
+    </div>
+</body>
+</html> 
